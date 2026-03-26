@@ -1,4 +1,4 @@
-# AyED_2025-3
+# AyED_2026-3
 "Repositorio para la materia Algoritmos y Estructura de Datos - 2026"
 
 # Algoritmos y Estructura de Datos 2026
